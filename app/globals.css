@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: night --default;
+}
+
+/* DaisyUI 5 border-radius overrides */
+@theme inline {
+  --radius-selector: 6px;
+  --radius-field: 8px;
+  --radius-btn: 6px;
+  --radius-box: 8px;
+  --radius-badge: 6px;
+  --radius-tab: 6px;
+}
+
+/* Global button styles: 6px radius, 2px border at 50% transparency */
+.btn {
+  border-radius: 6px !important;
+  border-width: 2px !important;
+  border-style: solid !important;
+}
+
+/* Keep ghost/ghost btn borders subtle */
+.btn-ghost {
+  border-color: transparent !important;
+}
+
+/* Card / box roundness */
+.card,
+.modal-box,
+.alert,
+.drawer,
+.dropdown-content,
+.tab,
+.stats > .stat,
+.badge {
+  border-radius: 8px !important;
+}
+
+/* Input / select / textarea roundness */
+.input,
+.select,
+.textarea,
+.file-input,
+.textarea-sm,
+.input-sm,
+.select-sm {
+  border-radius: 8px !important;
+}
+
+/* Navbar roundness */
+.navbar {
+  border-radius: 8px !important;
+}
+
+/* Table roundness (outer card handles it, but just in case) */
+.table {
+  border-radius: 8px !important;
+}
+
+/* Avatar roundness for placeholder containers */
+.avatar placeholder > div {
+  border-radius: 8px !important;
+}
+
+/* Ensure dropdown menus escape any overflow containers */
+.dropdown-content {
+  z-index: 9999 !important;
+}
